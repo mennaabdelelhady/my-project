@@ -1,0 +1,3 @@
+I learned what version control is.
+Git tracks changes in files.
+Commits save snapshots of the project.
