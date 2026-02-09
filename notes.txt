@@ -1,3 +1,4 @@
-I learned what version control is.
+I learned that version control helps track project history.
 Git tracks changes in files.
 Commits save snapshots of the project.
+Branches allow parallel development.
